@@ -1,0 +1,6 @@
+{
+  "name": "عيادة خالد العنزي – Khalid Clinic EMR",
+  "description": "Integrated bilingual Electronic Medical Records (EMR), clinic queue management, and patient portal for Khalid Clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
